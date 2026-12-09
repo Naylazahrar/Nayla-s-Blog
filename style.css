@@ -1,0 +1,1017 @@
+
+/* ==========================================
+   NAYLA'S BLOG
+   Soft Pink, Clean & Minimalist
+========================================== */
+
+
+/* ==========================================
+   1. COLOR PALETTE
+========================================== */
+
+:root {
+    --background: #FFF8FA;
+    --secondary: #FCE4EC;
+    --accent: #F5BFD0;
+    --primary: #C77D98;
+    --dark-pink: #A35373;
+    --hover-pink: #884760;
+    --text: #523740;
+    --muted: #805E69;
+    --white: #FFFFFF;
+    --border: #F0D6DF;
+}
+
+
+/* ==========================================
+   2. GLOBAL STYLING
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.4;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+::selection {
+    background-color: var(--accent);
+    color: var(--text);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--dark-pink);
+    outline-offset: 5px;
+}
+
+
+/* ==========================================
+   3. NAVIGATION BAR
+========================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80px;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--dark-pink);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    position: relative;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--dark-pink);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+
+/* ==========================================
+   4. HERO SECTION
+========================================== */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 90px 0;
+
+    background: linear-gradient(
+        135deg,
+        #FFF8FA 0%,
+        #FCE4EC 50%,
+        #FFF8FA 100%
+    );
+}
+
+.hero-content {
+    animation: fadeIn 0.8s ease;
+}
+
+.hero .eyebrow {
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 88px);
+    font-weight: 600;
+    letter-spacing: -2px;
+    margin: 15px 0;
+    color: var(--text);
+}
+
+.hero h2 {
+    font-size: clamp(19px, 3vw, 28px);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--dark-pink);
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 25px auto 35px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   5. BUTTONS & LINKS
+========================================== */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 28px;
+    background-color: var(--dark-pink);
+    border: 1px solid var(--dark-pink);
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--hover-pink);
+    border-color: var(--hover-pink);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(168, 93, 121, 0.15);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--dark-pink);
+}
+
+.btn-outline:hover {
+    color: var(--white);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--dark-pink);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--hover-pink);
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   6. ABOUT ME SECTION
+========================================== */
+
+.about-preview {
+    background-color: var(--secondary);
+    padding: 80px 0;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+/* Inisial profil sementara */
+
+.profile-placeholder {
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--accent);
+    border-radius: 50%;
+    border: 7px solid var(--white);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 90px;
+    color: var(--dark-pink);
+    box-shadow: 0 8px 25px rgba(168, 93, 121, 0.12);
+}
+
+/* Foto profil jika sudah ditambahkan */
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 7px solid var(--white);
+    box-shadow: 0 8px 25px rgba(168, 93, 121, 0.12);
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.about-text h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--dark-pink);
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+
+/* ==========================================
+   7. ASSIGNMENTS SECTION
+========================================== */
+
+.assignments-section {
+    padding: 90px 0;
+    background-color: var(--background);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* Layout empat tugas: 2 kolom x 2 baris */
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+/* ==========================================
+   8. ASSIGNMENT CARDS
+========================================== */
+
+.assignment-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.assignment-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(168, 93, 121, 0.13);
+}
+
+
+/* Bagian atas card */
+
+.card-cover {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--secondary),
+        var(--accent)
+    );
+}
+
+.card-cover span {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--dark-pink);
+}
+
+
+/* Variasi soft pink pada setiap card */
+
+.assignment-card:nth-child(1) .card-cover {
+    background: linear-gradient(
+        135deg,
+        #FCE4EC,
+        #F5BFD0
+    );
+}
+
+.assignment-card:nth-child(2) .card-cover {
+    background: linear-gradient(
+        135deg,
+        #FFF0F5,
+        #EEC1D1
+    );
+}
+
+.assignment-card:nth-child(3) .card-cover {
+    background: linear-gradient(
+        135deg,
+        #FCE7EF,
+        #F3CDD9
+    );
+}
+
+.assignment-card:nth-child(4) .card-cover {
+    background: linear-gradient(
+        135deg,
+        #FBE4EB,
+        #EAB8CA
+    );
+}
+
+
+/* Bagian isi card */
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 28px;
+}
+
+.card-content .eyebrow {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.card-content h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 8px 0 12px;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 25px;
+    overflow-wrap: break-word;
+}
+
+/* Membuat posisi tombol sejajar */
+
+.card-content .text-link {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.view-all {
+    text-align: center;
+    margin-top: 45px;
+}
+
+
+/* ==========================================
+   9. FOOTER
+========================================== */
+
+.footer {
+    background-color: var(--secondary);
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 45px 0 25px;
+}
+
+.footer h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--dark-pink);
+}
+
+.footer p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 8px 0 25px;
+}
+
+.copyright {
+    border-top: 1px solid var(--accent);
+    padding-top: 20px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   10. ANIMATION
+========================================== */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==========================================
+   11. RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 992px) {
+
+    .about-content {
+        gap: 40px;
+    }
+
+    .profile-placeholder,
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .profile-placeholder {
+        font-size: 75px;
+    }
+
+    .assignment-grid {
+        gap: 20px;
+    }
+
+    .card-content {
+        padding: 23px;
+    }
+
+}
+
+
+/* ==========================================
+   12. RESPONSIVE - MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 140px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 18px 0;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 22px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .about-preview {
+        padding: 55px 0;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .profile-placeholder,
+    .profile-photo {
+        width: 165px;
+        height: 165px;
+    }
+
+    .profile-placeholder {
+        font-size: 65px;
+    }
+
+    .about-text h2 {
+        font-size: 30px;
+    }
+
+    .about-text p {
+        font-size: 13px;
+    }
+
+    .assignments-section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .assignment-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .card-cover {
+        height: 145px;
+    }
+
+    .card-cover span {
+        font-size: 55px;
+    }
+
+    .card-content {
+        padding: 22px;
+    }
+
+    .card-content h3 {
+        font-size: 25px;
+    }
+
+    .footer h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* ==========================================
+   13. RESPONSIVE - SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .eyebrow {
+        letter-spacing: 1px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .btn {
+        padding: 12px 22px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* ==========================================
+   14. ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* ==========================================
+   15. ABOUT ME - PAGE HEADER
+========================================== */
+
+.page-header {
+    padding: 80px 0;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        var(--background),
+        var(--secondary),
+        var(--background)
+    );
+}
+
+.page-header h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 600;
+    margin: 12px 0;
+    color: var(--text);
+}
+
+.page-header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   16. ABOUT ME - PERSONAL PROFILE
+========================================== */
+
+.profile-section {
+    padding: 90px 0;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    align-items: center;
+    gap: 70px;
+    max-width: 1000px;
+}
+
+.profile-image-wrapper {
+    background-color: var(--secondary);
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.about-profile-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+.profile-description h2 {
+    font-size: 48px;
+    font-weight: 600;
+    margin: 8px 0;
+    color: var(--text);
+}
+
+.profile-description h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dark-pink);
+}
+
+.profile-divider {
+    width: 65px;
+    height: 3px;
+    background-color: var(--accent);
+    margin: 25px 0;
+    border-radius: 5px;
+}
+
+.profile-description p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================
+   17. ABOUT ME - BIODATA
+========================================== */
+
+.biodata-section {
+    background-color: var(--secondary);
+    padding: 75px 0;
+}
+
+.biodata-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 15px 35px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+}
+
+.biodata-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.biodata-row:last-child {
+    border-bottom: none;
+}
+
+.biodata-label {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.biodata-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+    text-align: right;
+}
+
+
+/* ==========================================
+   18. ABOUT ME - BLOG PURPOSE
+========================================== */
+
+.blog-purpose-section {
+    padding: 90px 0;
+}
+
+.blog-purpose-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px;
+    background: linear-gradient(
+        135deg,
+        var(--secondary),
+        var(--background)
+    );
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.blog-purpose-card h2 {
+    font-size: 38px;
+    font-weight: 600;
+    margin: 12px 0 20px;
+}
+
+.blog-purpose-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.blog-purpose-card .btn {
+    margin-top: 15px;
+}
+
+
+/* ==========================================
+   19. ABOUT ME - RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 992px) {
+
+    .profile-layout {
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .profile-description h2 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* ==========================================
+   20. ABOUT ME - RESPONSIVE MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .page-header {
+        padding: 55px 0;
+    }
+
+    .page-header p {
+        font-size: 13px;
+    }
+
+    .profile-section {
+        padding: 55px 0;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .profile-image-wrapper {
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+
+    .profile-description {
+        text-align: center;
+    }
+
+    .profile-description h2 {
+        font-size: 34px;
+    }
+
+    .profile-description p {
+        font-size: 13px;
+    }
+
+    .profile-divider {
+        margin: 22px auto;
+    }
+
+    .biodata-section {
+        padding: 55px 0;
+    }
+
+    .biodata-card {
+        padding: 10px 22px;
+    }
+
+    .biodata-label,
+    .biodata-value {
+        font-size: 12px;
+    }
+
+    .biodata-row {
+        padding: 18px 0;
+        gap: 15px;
+    }
+
+    .blog-purpose-section {
+        padding: 55px 0;
+    }
+
+    .blog-purpose-card {
+        padding: 28px;
+    }
+
+    .blog-purpose-card h2 {
+        font-size: 30px;
+    }
+
+    .blog-purpose-card p {
+        font-size: 13px;
+    }
+
+}
