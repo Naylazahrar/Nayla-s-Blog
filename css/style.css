@@ -1015,3 +1015,644 @@ a:focus-visible {
     }
 
 }
+
+
+/* ==========================================
+   PROFIL MATA KULIAH
+========================================== */
+
+.course-profile-section {
+    padding: 80px 0;
+    background-color: var(--background);
+}
+
+.course-profile-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+}
+
+.course-profile-card h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 10px 0;
+}
+
+.course-profile-card h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.course-profile-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+    text-align: justify;
+}
+
+.course-divider {
+    height: 1px;
+    background-color: var(--border);
+    margin: 28px 0;
+}
+
+/* Tujuan Pembelajaran */
+
+.course-objectives {
+    padding-left: 22px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.course-objectives li {
+    margin-bottom: 10px;
+}
+
+.course-objectives li::marker {
+    color: var(--dark-pink);
+}
+
+/* Materi Pembelajaran */
+
+.course-topics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.topic-item {
+    background-color: var(--secondary);
+    color: var(--dark-pink);
+    padding: 20px 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Tampilan pada HP */
+
+@media (max-width: 768px) {
+
+    .course-profile-section {
+        padding: 50px 0;
+    }
+
+    .course-profile-card {
+        padding: 25px;
+    }
+
+    .course-profile-card h2 {
+        font-size: 28px;
+    }
+
+    .course-profile-card h3 {
+        font-size: 21px;
+    }
+
+    .course-topics {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   CATATAN PEMBELAJARAN
+========================================== */
+
+.learning-section {
+    padding: 80px 0;
+    background-color: var(--background);
+}
+
+.learning-list {
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+
+/* Kotak Materi */
+
+.learning-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+}
+
+.learning-card h2 {
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 12px 0 22px;
+}
+
+.learning-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.learning-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    text-align: justify;
+}
+
+
+/* Garis Pemisah */
+
+.learning-divider {
+    width: 100%;
+    height: 1px;
+    background-color: var(--border);
+    margin: 25px 0;
+}
+
+
+/* Poin Pembelajaran */
+
+.learning-points {
+    padding-left: 22px;
+    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.learning-points li {
+    margin-bottom: 8px;
+}
+
+.learning-points li::marker {
+    color: var(--dark-pink);
+}
+
+
+/* Catatan Pribadi */
+
+.personal-note {
+    background-color: #FFF1F5;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.personal-note h3 {
+    font-size: 21px;
+    color: var(--dark-pink);
+    margin-bottom: 12px;
+}
+
+.personal-note p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* Tampilan pada HP */
+
+@media (max-width: 768px) {
+
+    .learning-section {
+        padding: 45px 0;
+    }
+
+    .learning-list {
+        gap: 25px;
+    }
+
+    .learning-card {
+        padding: 25px;
+    }
+
+    .learning-card h2 {
+        font-size: 27px;
+    }
+
+    .learning-card h3 {
+        font-size: 20px;
+    }
+
+    .learning-card p,
+    .learning-points {
+        font-size: 13px;
+    }
+
+    .personal-note {
+        padding: 18px;
+    }
+
+}
+
+
+/* ==========================================
+   PENGANTAR PROYEK PENELITIAN
+========================================== */
+
+.project-intro-section {
+    padding: 60px 0 0;
+    background-color: var(--background);
+}
+
+.project-intro-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+}
+
+.project-intro-card h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.5;
+    margin: 15px 0 25px;
+}
+
+.project-intro-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.project-intro-card p:last-child {
+    margin-bottom: 0;
+}
+
+.assignment-list-section {
+    padding-top: 35px;
+}
+
+/* Tampilan pada HP */
+
+@media (max-width: 768px) {
+
+    .project-intro-section {
+        padding-top: 40px;
+    }
+
+    .project-intro-card {
+        padding: 25px;
+    }
+
+    .project-intro-card h2 {
+        font-size: 23px;
+    }
+
+    .project-intro-card p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ==========================================
+   REFLEKSI KESELURUHAN
+========================================== */
+
+.reflection-section {
+    padding: 70px 0;
+    background-color: var(--background);
+}
+
+.reflection-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+}
+
+.reflection-card h2 {
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.reflection-divider {
+    height: 1px;
+    width: 100%;
+    background-color: var(--border);
+    margin: 25px 0;
+}
+
+.reflection-card p {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--muted);
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.reflection-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   SIKAP DAN PENGETAHUAN
+========================================== */
+
+.growth-section {
+    padding: 70px 0;
+    background-color: var(--secondary);
+}
+
+.growth-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.growth-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.05);
+}
+
+.growth-card .eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.growth-card h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 10px 0 20px;
+}
+
+.growth-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.growth-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Poin Sikap dan Pengetahuan */
+
+.growth-points {
+    padding-left: 22px;
+    margin: 20px 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.growth-points li {
+    margin-bottom: 10px;
+}
+
+.growth-points li::marker {
+    color: var(--dark-pink);
+}
+
+
+/* ==========================================
+   TAMPILAN RESPONSIF
+========================================== */
+
+@media (max-width: 768px) {
+
+    .reflection-section,
+    .growth-section {
+        padding: 45px 0;
+    }
+
+    .reflection-card,
+    .growth-card {
+        padding: 25px;
+    }
+
+    .reflection-card h2 {
+        font-size: 28px;
+    }
+
+    .growth-card h3 {
+        font-size: 23px;
+    }
+
+    .reflection-card p,
+    .growth-card p,
+    .growth-points {
+        font-size: 13px;
+    }
+
+}
+
+/* ==========================================
+   PEMBARUAN NAVIGASI
+========================================== */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ==========================================
+   BERANDA - JELAJAHI ISI BLOG
+========================================== */
+
+.explore-section {
+    padding: 80px 0;
+    background-color: var(--secondary);
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.explore-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(168, 93, 121, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(168, 93, 121, 0.12);
+}
+
+.explore-number {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 35px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.explore-card h3 {
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 10px 0 15px;
+}
+
+.explore-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.explore-card .text-link {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Kotak terakhir memenuhi lebar dua kolom */
+
+.explore-card:last-child {
+    grid-column: 1 / -1;
+}
+
+
+/* ==========================================
+   BERANDA - MATERI PEMBELAJARAN
+========================================== */
+
+.home-topics-section {
+    padding: 80px 0;
+    background-color: var(--background);
+}
+
+.home-topics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.home-topic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    padding: 30px 20px;
+    background-color: var(--secondary);
+    color: var(--dark-pink);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.home-topic:hover {
+    background-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+
+/* ==========================================
+   BERANDA - TAMPILAN HP
+========================================== */
+
+@media (max-width: 768px) {
+
+    .explore-section,
+    .home-topics-section {
+        padding: 50px 0;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .explore-card {
+        padding: 25px;
+    }
+
+    .explore-card h3 {
+        font-size: 23px;
+    }
+
+    .explore-card p {
+        font-size: 13px;
+    }
+
+    .home-topics-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .home-topic {
+        min-height: 90px;
+        font-size: 21px;
+    }
+
+}
