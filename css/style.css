@@ -1656,3 +1656,410 @@ a:focus-visible {
     }
 
 }
+
+
+/* ==========================================
+   DESAIN BARU HALAMAN HASIL KARYA
+========================================== */
+
+/* JUDUL HALAMAN */
+
+.nayla-work-banner {
+    padding: 65px 0;
+    text-align: center;
+
+    background: linear-gradient(
+        120deg,
+        #FFF0F5,
+        #FCE4EC
+    );
+}
+
+.nayla-work-banner h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    color: var(--text);
+    margin: 12px 0 18px;
+}
+
+.nayla-work-banner p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* PENGANTAR PROYEK PENELITIAN */
+
+.nayla-research-section {
+    padding: 60px 0;
+}
+
+.nayla-research-intro {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--dark-pink);
+    border-radius: 18px;
+    padding: 40px;
+}
+
+.nayla-research-intro h2 {
+    font-size: clamp(23px, 3vw, 32px);
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--text);
+    margin: 15px 0 25px;
+}
+
+.nayla-research-intro p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.nayla-research-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.nayla-research-tags span {
+    background-color: var(--secondary);
+    color: var(--dark-pink);
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* BAGIAN EMPAT HASIL KARYA */
+
+.nayla-works-section {
+    padding: 0 0 65px;
+}
+
+.nayla-works-section .section-heading {
+    margin-bottom: 35px;
+}
+
+.nayla-works-section .section-heading h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    color: var(--text);
+}
+
+.nayla-works-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+
+/* KARTU HASIL KARYA */
+
+.nayla-work-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.nayla-work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(163, 83, 115, 0.12);
+}
+
+
+/* SAMPUL KARTU */
+
+.nayla-work-cover {
+    min-height: 180px;
+    position: relative;
+    overflow: hidden;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background: linear-gradient(
+        135deg,
+        #884760,
+        #B5748E
+    );
+}
+
+.nayla-work-number {
+    position: absolute;
+    top: -20px;
+    right: 10px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 145px;
+    font-weight: 800;
+    line-height: 1;
+
+    color: rgba(255, 255, 255, 0.13);
+    pointer-events: none;
+}
+
+.nayla-work-type {
+    position: relative;
+    z-index: 1;
+
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.nayla-work-cover h3 {
+    position: relative;
+    z-index: 1;
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.2;
+}
+
+
+/* VARIASI WARNA SAMPUL */
+
+.nayla-work-cover.proposal-cover {
+    background: linear-gradient(
+        135deg,
+        #884760,
+        #AD6B85
+    );
+}
+
+.nayla-work-cover.podcast-cover {
+    background: linear-gradient(
+        135deg,
+        #A35373,
+        #BF8298
+    );
+}
+
+.nayla-work-cover.infographic-cover {
+    background: linear-gradient(
+        135deg,
+        #A3637C,
+        #C48BA0
+    );
+}
+
+.nayla-work-cover.report-cover {
+    background: linear-gradient(
+        135deg,
+        #84465E,
+        #B2768C
+    );
+}
+
+
+/* ISI KARTU */
+
+.nayla-work-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.nayla-work-content .eyebrow {
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.nayla-work-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.nayla-work-content p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* TOMBOL HASIL KARYA */
+
+.nayla-work-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.nayla-work-actions .btn {
+    font-size: 12px;
+    padding: 11px 18px;
+    border-radius: 8px;
+}
+
+
+/* PRATINJAU INFOGRAFIS */
+
+.nayla-infographic-preview {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.nayla-infographic-preview img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 6px;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.nayla-infographic-preview img:hover {
+    transform: scale(1.02);
+}
+
+
+/* MAKNA HASIL PEMBELAJARAN */
+
+.nayla-learning-meaning {
+    padding: 0 0 65px;
+}
+
+.nayla-meaning-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 40px;
+}
+
+.nayla-meaning-card h2 {
+    color: var(--text);
+    font-size: 28px;
+    margin: 12px 0 20px;
+}
+
+.nayla-meaning-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.nayla-meaning-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* NAVIGASI ANTARHALAMAN */
+
+.nayla-page-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+
+/* ==========================================
+   TAMPILAN RESPONSIF
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+    .nayla-work-banner {
+        padding: 45px 0;
+    }
+
+    .nayla-research-section {
+        padding: 35px 0;
+    }
+
+    .nayla-research-intro {
+        padding: 25px;
+    }
+
+    .nayla-research-intro h2 {
+        font-size: 23px;
+    }
+
+    .nayla-works-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .nayla-work-cover {
+        min-height: 150px;
+        padding: 25px;
+    }
+
+    .nayla-work-cover h3 {
+        font-size: 32px;
+    }
+
+    .nayla-work-number {
+        font-size: 120px;
+    }
+
+    .nayla-work-content {
+        padding: 25px;
+    }
+
+    .nayla-work-content h3 {
+        font-size: 21px;
+    }
+
+    .nayla-work-actions .btn {
+        flex: 1;
+        text-align: center;
+    }
+
+    .nayla-infographic-preview img {
+        height: 200px;
+    }
+
+    .nayla-meaning-card {
+        padding: 25px;
+    }
+
+    .nayla-meaning-card h2 {
+        font-size: 24px;
+    }
+
+    .nayla-page-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nayla-page-actions .btn {
+        text-align: center;
+    }
+
+}
